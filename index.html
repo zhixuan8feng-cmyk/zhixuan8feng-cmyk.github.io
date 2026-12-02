@@ -60,6 +60,34 @@
         .contact-info a:hover {
             color: #000;
         }
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: #111;
+            margin: 40px 0 8px 0;
+        }
+        .paper {
+            margin: 20px 0;
+        }
+        .paper-title {
+            font-size: 1.12rem;
+            color: #111;
+        }
+        .paper-note {
+            font-size: 0.95rem;
+            color: #666;
+            font-style: italic;
+        }
+        .paper-abstract {
+            margin: 6px 0;
+            font-size: 1.02rem;
+            text-align: justify;
+        }
+        .paper-title a {
+            color: #1a0dab;
+            font-size: 0.95rem;
+            text-decoration: underline;
+        }
     </style>
 </head>
 <body>
@@ -84,6 +112,20 @@
     <div class="contact-info">
         Department of Economics, North Carolina State University<br>
         Email: <a href="mailto:zfeng9@ncsu.edu">zfeng9@ncsu.edu</a>
+    </div>
+
+    <h2>Research</h2>
+    
+    <div class="paper">
+        <div class="paper-title">“Regime-Switching in Multivariate Realized GARCH: A Block-Constrained Hidden Markov Approach” <a href="JMP-ZhixuanFeng.pdf" target="_blank">[PDF]</a></div>
+        <div class="paper-note">Job Market Paper</div>
+        <p class="paper-abstract">Proposes a two-stage Regime-Switching Multivariate Realized GARCH (RS-MRG) framework that embeds a Hidden Markov Model into the joint measurement system of standardized returns and high-frequency realized covariance measures. Sector-specific block constraints resolve the curse of dimensionality. Out-of-sample Model Confidence Set evaluations and Global Minimum Variance Portfolio backtests show substantial reductions in annualized portfolio volatility relative to standard MRG, CCC+, and DCC+ benchmarks.</p>
+    </div>
+    
+    <div class="paper">
+        <div class="paper-title">“Forecasting Multivariate Realized Kernel Covariance Matrices in High-Frequency Trading: A Comparative Analysis with Machine Learning” <a href="WP-ZhixuanFeng.pdf" target="_blank">[PDF]</a></div>
+        <div class="paper-note">Working Paper</div>
+        <p class="paper-abstract">Constructs high-dimensional daily realized covariance matrices for 50 U.S. equities using Multivariate Realized Kernels with pairwise refresh time and Parzen weights, and compares VAR, AR, and HAR forecasts with Lasso, Ridge, and Elastic Net regularization across rolling out-of-sample horizons.</p>
     </div>
 
 </body>
